@@ -1,0 +1,30 @@
+export const STATES = {
+    IDLE: 'IDLE',
+    MOVING_UP: 'MOVING_UP',
+    MOVING_DOWN: 'MOVING_DOWN',
+    DOOR_OPENING: 'DOOR_OPENING',
+    DOOR_OPEN: 'DOOR_OPEN',
+    DOOR_CLOSING: 'DOOR_CLOSING',
+    EMERGENCY_STOP: 'EMERGENCY_STOP'
+};
+
+export const DIRECTIONS = {
+    UP: 'UP',
+    DOWN: 'DOWN',
+    NONE: 'NONE'
+};
+
+export const DOOR_STATES = {
+    OPEN: 'OPEN',
+    CLOSED: 'CLOSED',
+    OPENING: 'OPENING',
+    CLOSING: 'CLOSING'
+};
+
+export const CONFIG = {
+    TOTAL_FLOORS: 8, // 0, 1, 2, 3, 4, 5, 6, 7
+    DOOR_OPEN_DURATION: 2000,
+    DOOR_ANIMATION_DURATION: 1000,
+    TRAVEL_TIME_PER_FLOOR: 1000,
+    IDLE_TIMEOUT_TO_GROUND: 10000,
+};
