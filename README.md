@@ -2,8 +2,6 @@
 
 A high-fidelity, interactive elevator simulation built with modern web technologies. This project features a professional-grade engineering console, real-time physics-based movement, and complex elevator logic.
 
-![Lift Simulator Preview](https://github.com/user-attachments/assets/your-screenshot-placeholder.png)
-
 ## 🚀 Features
 
 - **High-Fidelity Simulation**: 8-floor hoistway with realistic mechanical components and physics-based movement.
