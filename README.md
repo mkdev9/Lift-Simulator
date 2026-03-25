@@ -2,7 +2,7 @@
 
 A high-fidelity, interactive elevator simulation built with modern web technologies. This project features a professional-grade engineering console, real-time physics-based movement, and complex elevator logic.
 
-## 🚀 Features
+##  Features
 
 - **High-Fidelity Simulation**: 8-floor hoistway with realistic mechanical components and physics-based movement.
 - **Traction Motor Console**: Real-time RPM display and traction frequency modulation.
@@ -14,7 +14,7 @@ A high-fidelity, interactive elevator simulation built with modern web technolog
 - **Ambient Audio Layer**: Immersive sound effects for movement, door operations, and notifications.
 - **Live Telemetry**: Real-time feedback on service state, vector (direction), and door security status.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Core**: Vanilla JavaScript (ES Modules)
 - **Frontend Architecture**: Vite
@@ -24,7 +24,7 @@ A high-fidelity, interactive elevator simulation built with modern web technolog
   - `RequestQueue.js`: Optimized dispatching algorithm
   - `AudioManager.js`: Managed ambient soundscapes
 
-## 📦 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -54,7 +54,7 @@ A high-fidelity, interactive elevator simulation built with modern web technolog
    npm run build
    ```
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 ├── src/
